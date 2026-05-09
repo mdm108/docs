@@ -65,6 +65,7 @@ support:
   still_need_help: Still need help?
   contact_support: Contact support
   ask_community: Ask the GitHub community
+  join_telegram_channel: Join Telegram channel
 survey:
   able_to_find: Did this doc help you?
   yes: Yes
